@@ -3,7 +3,7 @@
 
 <div class="container">
     <h1 class="page-title">
-        <?php single_cat_title(); ?> <!-- Dynamically displays category name -->
+        <?php single_cat_title(); ?> 
     </h1>
 
     <?php if (have_posts()) : ?>
@@ -22,7 +22,7 @@
                         </div>
                     <?php endif; ?>
                     <p><?php the_excerpt(); ?></p>
-                    <a href="<?php the_permalink(); ?>" class="read-more">Read More →</a>
+                    <a href="<?php the_permalink(); ?>" class="read-more">Read More</a>
                 </article>
             <?php endwhile; ?>
         </div>
