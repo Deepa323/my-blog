@@ -1,5 +1,5 @@
 <?php
-// Exit if accessed directly.
+
 if ( ! defined( 'ABSPATH' ) ) exit;
 
 add_action( 'after_setup_theme', function() {
@@ -16,7 +16,7 @@ add_action( 'wp_enqueue_scripts', function() {
     wp_enqueue_style( 'myblog-style', get_stylesheet_uri(), [], wp_get_theme()->get( 'Version' ) );
 } );
 
-// Sidebar (optional)
+// Sidebar 
 add_action( 'widgets_init', function() {
     register_sidebar( [
         'name'          => __( 'Main Sidebar', 'myblog' ),
