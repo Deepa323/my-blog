@@ -18,15 +18,15 @@ Installation
 
 Download the theme .zip file
 
-Go to WordPress Dashboard → Appearance → Themes → Add New → Upload Theme
+Go to WordPress Dashboard -> Appearance -> Themes -> Add New -> Upload Theme
 
 Upload the .zip and activate the theme
 
 Usage
 
-Add new posts under Posts → Add New
+Add new posts under Posts - Add New
 
-Create categories under Posts → Categories
+Create categories under Posts -> Categories
 
 Assign categories to posts to display them separately on the blog
 
