@@ -11,7 +11,7 @@
     <div class="container header-inner">
         <div class="logo">
             <a href="<?php echo home_url(); ?>">
-                <!-- Replace with your logo image -->
+                
                 <img src="<?php echo get_template_directory_uri(); ?>/assets/dummy-image-square.jpg" alt="<?php bloginfo('name'); ?>">
             </a>
         </div>
